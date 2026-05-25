@@ -1,0 +1,7 @@
+{
+  "tool_name": "Bash",
+  "tool_input_preview": "{\"command\":\"grep -n \\\"\\\\.errors\\\" /Users/hongpaul/develop/project-persnol/claude-auto-idea/projects/localvault/app/api/vault/setup/route.ts /Users/hongpaul/develop/project-persnol/claude-auto-idea/pro...",
+  "error": "Exit code 1\n(eval):1: no matches found: /Users/hongpaul/develop/project-persnol/claude-auto-idea/projects/localvault/app/api/credentials/[id]/route.ts",
+  "timestamp": "2026-05-25T03:47:02.673Z",
+  "retry_count": 4
+}
